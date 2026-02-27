@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Face2Feeling — Emotional Reflection Prototype</title>
+
+  <!-- Google Fonts – clean, therapy-inspired typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Lucide Icons (lightweight icon set) -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       HEADER / NAVIGATION
+       ============================================================ -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <!-- Logo / Brand -->
+      <a href="#" class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <i data-lucide="heart-pulse" class="icon"></i>
+        </span>
+        <span class="brand-text">Face<span class="brand-accent">2</span>Feeling</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="main-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+        </ul>
+      </nav>
+
+      <!-- CTA in header -->
+      <a href="#session" class="btn btn-primary btn-sm header-cta">Start Session</a>
+
+      <!-- Mobile menu toggle -->
+      <button class="mobile-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <i data-lucide="menu" class="icon"></i>
+      </button>
+    </div>
+
+    <!-- Mobile navigation drawer -->
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <ul class="mobile-nav-list">
+        <li><a href="#hero" class="nav-link">Home</a></li>
+        <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#session" class="btn btn-primary btn-block">Start Session</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         HERO SECTION
+         ============================================================ -->
+    <section class="hero" id="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p class="hero-tag">Emotional Awareness Prototype</p>
+          <h1 class="hero-title">
+            Understand Your Emotions<br />
+            Through Your <span class="highlight">Voice</span>
+          </h1>
+          <p class="hero-desc">
+            Face2Feeling analyzes your spoken words using real VADER sentiment
+            analysis to detect emotional tone — then provides calm,
+            therapy‑inspired reflective feedback. Supports English and Tagalog
+            speech.
+          </p>
+          <div class="hero-actions">
+            <a href="#session" class="btn btn-primary btn-lg">
+              <i data-lucide="play-circle" class="icon"></i>
+              Start Session
+            </a>
+            <a href="#how-it-works" class="btn btn-outline btn-lg">Learn More</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-illustration">
+            <div class="illustration-circle circle-1"></div>
+            <div class="illustration-circle circle-2"></div>
+            <div class="illustration-circle circle-3"></div>
+            <div class="illustration-icon">
+              <i data-lucide="audio-waveform" class="icon-xl"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Soft wave divider -->
+      <div class="wave-divider">
+        <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+          <path d="M0,40 C360,100 1080,0 1440,60 L1440,100 L0,100 Z" fill="#ffffff"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         HOW IT WORKS SECTION
+         ============================================================ -->
+    <section class="how-it-works" id="how-it-works">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">Process</p>
+          <h2 class="section-title">How It Works</h2>
+          <p class="section-desc">
+            A clean five‑step flow — from speech to reflection.
+          </p>
+        </div>
+
+        <div class="steps">
+          <!-- Step 1 -->
+          <div class="step">
+            <div class="step-number">1</div>
+            <div class="step-content">
+              <h3>Record</h3>
+              <p>Start recording and speak freely in English or Tagalog.</p>
+            </div>
+          </div>
+          <!-- Step 2 -->
+          <div class="step">
+            <div class="step-number">2</div>
+            <div class="step-content">
+              <h3>Transcribe</h3>
+              <p>Speech‑to‑Text converts your words into a live transcript.</p>
+            </div>
+          </div>
+          <!-- Step 3 -->
+          <div class="step">
+            <div class="step-number">3</div>
+            <div class="step-content">
+              <h3>Stop &amp; Analyze</h3>
+              <p>Stop recording and hit Analyze. VADER evaluates your full transcript.</p>
+            </div>
+          </div>
+          <!-- Step 4 -->
+          <div class="step">
+            <div class="step-number">4</div>
+            <div class="step-content">
+              <h3>Detect Vocal Tone</h3>
+              <p>Audio tone model detects emotional tone from your voice (placeholder).</p>
+            </div>
+          </div>
+          <!-- Step 5 -->
+          <div class="step">
+            <div class="step-number">5</div>
+            <div class="step-content">
+              <h3>Reflect</h3>
+              <p>Receive calm, therapy‑inspired reflective feedback based on your results.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ABOUT SECTION
+         ============================================================ -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">About the Project</p>
+          <h2 class="section-title">What is Face2Feeling?</h2>
+          <p class="section-desc">
+            Face2Feeling is a web‑based prototype promoting emotional awareness
+            through voice interaction. It demonstrates how spoken language can
+            be analyzed to encourage self‑reflection — no camera required.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <!-- Feature Card 1 -->
+          <div class="feature-card">
+            <div class="feature-icon-wrap">
+              <i data-lucide="mic" class="icon"></i>
+            </div>
+            <h3 class="feature-title">Multilingual Speech</h3>
+            <p class="feature-desc">
+              Captures your voice in English or Tagalog and converts it to
+              text for real VADER sentiment analysis.
+            </p>
+          </div>
+
+          <!-- Feature Card 2 -->
+          <div class="feature-card">
+            <div class="feature-icon-wrap">
+              <i data-lucide="bar-chart-3" class="icon"></i>
+            </div>
+            <h3 class="feature-title">VADER Sentiment</h3>
+            <p class="feature-desc">
+              Real sentiment analysis powered by VADER — compound, positive,
+              neutral, and negative scores from your transcript.
+            </p>
+          </div>
+
+          <!-- Feature Card 3 -->
+          <div class="feature-card">
+            <div class="feature-icon-wrap">
+              <i data-lucide="message-circle-heart" class="icon"></i>
+            </div>
+            <h3 class="feature-title">Reflective Feedback</h3>
+            <p class="feature-desc">
+              Generates gentle, therapy‑inspired reflective guidance based
+              on your sentiment results.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SESSION INTERFACE (CORE SECTION)
+         ============================================================ -->
+    <section class="session" id="session">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">Session</p>
+          <h2 class="section-title">Voice Reflection Session</h2>
+          <p class="section-desc">
+            Record your thoughts, then analyze. We process your full transcript
+            after you stop — ensuring complete context for accurate sentiment.
+          </p>
+        </div>
+
+        <!-- Dashboard grid -->
+        <div class="dashboard">
+
+          <!-- ── Recording Control Card ── -->
+          <div class="dash-card recording-card">
+            <div class="dash-card-header">
+              <i data-lucide="mic" class="icon-sm"></i>
+              <h3>Recording</h3>
+            </div>
+
+            <!-- Microphone status visualizer -->
+            <div class="mic-status" id="micStatus">
+              <div class="mic-visualizer" id="micVisualizer">
+                <div class="mic-ring mic-ring-outer"></div>
+                <div class="mic-ring mic-ring-inner"></div>
+                <div class="mic-icon-wrap">
+                  <i data-lucide="mic" class="icon-lg"></i>
+                </div>
+              </div>
+              <p class="mic-label" id="micLabel">Tap Start Recording to begin</p>
+
+              <!-- Recording timer -->
+              <div class="recording-timer" id="recordingTimer">
+                <span class="timer-dot" id="timerDot"></span>
+                <span class="timer-text" id="timerText">00:00</span>
+              </div>
+
+              <span class="lang-badge">
+                <i data-lucide="languages" class="icon-xs"></i>
+                Supports English &amp; Tagalog
+              </span>
+            </div>
+
+            <!-- Recording controls: iPhone-style flow -->
+            <div class="recording-controls" id="recordingControls">
+              <!-- State: IDLE → show Start -->
+              <button class="btn btn-record btn-lg" id="btnStart">
+                <i data-lucide="circle" class="icon"></i>
+                Start Recording
+              </button>
+
+              <!-- State: RECORDING → show Pause + Stop -->
+              <button class="btn btn-warning btn-md" id="btnPause" style="display:none;">
+                <i data-lucide="pause" class="icon"></i>
+                Pause
+              </button>
+              <button class="btn btn-danger btn-md" id="btnStop" style="display:none;">
+                <i data-lucide="square" class="icon"></i>
+                Stop
+              </button>
+
+              <!-- State: PAUSED → show Resume + Stop -->
+              <button class="btn btn-primary btn-md" id="btnResume" style="display:none;">
+                <i data-lucide="play" class="icon"></i>
+                Resume
+              </button>
+
+              <!-- State: STOPPED → show Analyze + New Recording -->
+              <button class="btn btn-analyze btn-lg" id="btnAnalyze" style="display:none;">
+                <i data-lucide="scan-search" class="icon"></i>
+                Analyze Transcript
+              </button>
+              <button class="btn btn-outline btn-md" id="btnNewRecording" style="display:none;">
+                <i data-lucide="rotate-ccw" class="icon"></i>
+                New Recording
+              </button>
+            </div>
+
+            <!-- Language selector for STT -->
+            <div class="lang-selector">
+              <label class="lang-option">
+                <input type="radio" name="sttLang" value="en-US" checked />
+                <span class="lang-chip">
+                  <span class="lang-flag">EN</span> English
+                </span>
+              </label>
+              <label class="lang-option">
+                <input type="radio" name="sttLang" value="fil-PH" />
+                <span class="lang-chip">
+                  <span class="lang-flag">TL</span> Tagalog
+                </span>
+              </label>
+            </div>
+          </div>
+
+          <!-- ── Speech Transcription ── -->
+          <div class="dash-card speech-card">
+            <div class="dash-card-header">
+              <i data-lucide="file-text" class="icon-sm"></i>
+              <h3>Transcribed Speech</h3>
+            </div>
+            <div class="transcript-box" id="transcriptBox">
+              <p class="transcript-placeholder">
+                Your spoken words (English or Tagalog) will appear here…
+              </p>
+            </div>
+            <p class="transcript-hint" id="transcriptHint">
+              Analysis runs after you stop recording — for complete context.
+            </p>
+          </div>
+
+          <!-- ── Sentiment Results (VADER) ── -->
+          <div class="dash-card results-card" id="sentimentCard">
+            <div class="dash-card-header">
+              <i data-lucide="bar-chart-3" class="icon-sm"></i>
+              <h3>VADER Sentiment Analysis</h3>
+              <span class="badge badge-live" id="vaderBadge">Real Analysis</span>
+            </div>
+
+            <div class="result-items" id="sentimentResults">
+              <!-- Overall Sentiment Label -->
+              <div class="result-item">
+                <div class="result-label">
+                  <i data-lucide="message-square" class="icon-sm"></i>
+                  Overall Sentiment
+                </div>
+                <div class="result-value sentiment-value" id="sentimentLabel">—</div>
+                <div class="result-bar">
+                  <div class="result-bar-fill sentiment-bar" id="sentimentBar" style="width: 0%;" aria-label="Compound score"></div>
+                </div>
+                <span class="result-confidence" id="sentimentConf">Compound: —</span>
+              </div>
+
+              <!-- Positive Score -->
+              <div class="result-item">
+                <div class="result-label">
+                  <i data-lucide="smile" class="icon-sm"></i>
+                  Positive
+                </div>
+                <div class="result-value score-positive" id="posLabel">—</div>
+                <div class="result-bar">
+                  <div class="result-bar-fill positive-bar" id="posBar" style="width: 0%;"></div>
+                </div>
+              </div>
+
+              <!-- Neutral Score -->
+              <div class="result-item">
+                <div class="result-label">
+                  <i data-lucide="minus-circle" class="icon-sm"></i>
+                  Neutral
+                </div>
+                <div class="result-value score-neutral" id="neuLabel">—</div>
+                <div class="result-bar">
+                  <div class="result-bar-fill neutral-bar" id="neuBar" style="width: 0%;"></div>
+                </div>
+              </div>
+
+              <!-- Negative Score -->
+              <div class="result-item">
+                <div class="result-label">
+                  <i data-lucide="frown" class="icon-sm"></i>
+                  Negative
+                </div>
+                <div class="result-value score-negative" id="negLabel">—</div>
+                <div class="result-bar">
+                  <div class="result-bar-fill negative-bar" id="negBar" style="width: 0%;"></div>
+                </div>
+              </div>
+
+              <!-- Awaiting analysis overlay -->
+              <div class="awaiting-overlay" id="awaitingOverlay">
+                <i data-lucide="clock" class="icon-lg"></i>
+                <p>Record &amp; stop to see results</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- ── Emotional Tone (Audio — Placeholder) ── -->
+          <div class="dash-card tone-card">
+            <div class="dash-card-header">
+              <i data-lucide="audio-waveform" class="icon-sm"></i>
+              <h3>Emotional Tone (Audio)</h3>
+              <span class="badge badge-placeholder">Placeholder</span>
+            </div>
+
+            <div class="result-items">
+              <!-- Detected Emotion from Audio -->
+              <div class="result-item">
+                <div class="result-label">
+                  <i data-lucide="radio" class="icon-sm"></i>
+                  Detected Emotion
+                </div>
+                <div class="result-value" id="audioEmotionLabel">
+                  <!--
+                    PLACEHOLDER — Teachable Machine AUDIO Model:
+                    This will be implemented in a future phase.
+                    The audio model will classify vocal tone into:
+                    Calm, Happy, Sad, Angry, Fearful, Neutral.
+                  -->
+                  —
+                </div>
+                <div class="result-bar">
+                  <div class="result-bar-fill tone-bar" id="toneBar" style="width: 0%;"></div>
+                </div>
+                <span class="result-confidence" id="toneConf">Confidence: —</span>
+              </div>
+
+              <!-- Alignment -->
+              <div class="result-item alignment-item">
+                <div class="result-label">
+                  <i data-lucide="git-compare-arrows" class="icon-sm"></i>
+                  Emotion + Sentiment Alignment
+                </div>
+                <div class="result-value alignment-value" id="alignmentLabel">
+                  <!--
+                    PLACEHOLDER — Alignment Logic:
+                    Will compare VADER sentiment with audio emotion
+                    once the Teachable Machine model is connected.
+                  -->
+                  —
+                </div>
+              </div>
+
+              <div class="placeholder-notice">
+                <i data-lucide="info" class="icon-xs"></i>
+                Audio emotion detection will be added in a future phase
+                using a Teachable Machine audio model.
+              </div>
+            </div>
+          </div>
+
+          <!-- ── Reflective Feedback ── -->
+          <div class="dash-card feedback-card" id="feedbackCard">
+            <div class="dash-card-header">
+              <i data-lucide="sparkles" class="icon-sm"></i>
+              <h3>Reflective Feedback</h3>
+            </div>
+            <div class="feedback-box" id="feedbackBox">
+              <div class="feedback-content">
+                <div class="feedback-icon" aria-hidden="true">
+                  <i data-lucide="heart-handshake" class="icon-lg"></i>
+                </div>
+                <p class="feedback-text" id="feedbackText">
+                  Complete a recording and analyze it to receive
+                  personalized reflective feedback.
+                </p>
+                <span class="feedback-hint">
+                  This is reflective feedback, not a diagnosis.
+                </span>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /.dashboard -->
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FUTURE AI ADVICE SECTION (Disabled / Greyed Out)
+         ============================================================ -->
+    <section class="ai-advice" id="ai-advice">
+      <div class="container">
+        <div class="ai-advice-card">
+          <div class="ai-advice-badge">Coming Soon</div>
+          <div class="ai-advice-icon" aria-hidden="true">
+            <i data-lucide="bot" class="icon-lg"></i>
+          </div>
+          <h3>Future Feature: AI‑Generated Supportive Advice</h3>
+          <p>
+            This feature will provide supportive, non‑diagnostic guidance in
+            future versions. It will use a language model to offer personalized
+            reflective prompts based on session results.
+          </p>
+          <button class="btn btn-outline btn-md" disabled>
+            <i data-lucide="lock" class="icon"></i>
+            Not Yet Available
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         DISCLAIMER SECTION
+         ============================================================ -->
+    <section class="disclaimer" id="disclaimer">
+      <div class="container">
+        <div class="disclaimer-box">
+          <div class="disclaimer-icon" aria-hidden="true">
+            <i data-lucide="shield-alert" class="icon"></i>
+          </div>
+          <div class="disclaimer-content">
+            <h3>Important Disclaimer</h3>
+            <p>
+              <strong>Face2Feeling</strong> is a prototype designed for
+              <strong>educational purposes only</strong>. It does not provide
+              medical, psychological, or therapeutic diagnosis or treatment.
+              If you are experiencing emotional distress, please reach out to
+              a qualified mental health professional.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">
+        <i data-lucide="heart-pulse" class="icon-sm"></i>
+        Face<span class="brand-accent">2</span>Feeling
+      </p>
+      <p class="footer-copy">&copy; 2026 Face2Feeling. Educational prototype — not a medical tool.</p>
+    </div>
+  </footer>
+
+  <!-- Main script -->
+  <script src="app.js"></script>
+</body>
+</html>
